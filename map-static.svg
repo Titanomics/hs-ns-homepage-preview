@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-labelledby="t d" font-family="'Noto Sans KR Variable','Noto Sans KR','Malgun Gothic',system-ui,sans-serif">
+  <title id="t">HS신경외과의원 약도</title>
+  <desc id="d">동작대로 변 서송타워 7층. 4호선 총신대입구(이수)역 14번 출구 도보 약 1분, 7호선 이수역 12번 출구 도보 약 5분, 남성사계시장앞 버스정류장 도보 약 2분. 실제 거리와 축척은 다릅니다.</desc>
+  <rect width="1200" height="600" fill="#F5F0EB"/>
+  <!-- 블록 -->
+  <g fill="#EAE2DA" stroke="#E1D8D0" stroke-width="2">
+    <rect x="30" y="30" width="200" height="140" rx="12"/>
+    <rect x="260" y="30" width="200" height="140" rx="12"/>
+    <rect x="30" y="375" width="80" height="150" rx="12"/>
+    <rect x="610" y="375" width="150" height="150" rx="12"/>
+    <rect x="1000" y="150" width="170" height="110" rx="12"/>
+    <rect x="1000" y="375" width="170" height="150" rx="12"/>
+  </g>
+  <!-- 도로 -->
+  <rect x="0" y="270" width="1200" height="80" fill="#FFFFFF" stroke="#D4C8BC" stroke-width="2"/>
+  <rect x="500" y="0" width="80" height="600" fill="#FFFFFF" stroke="#D4C8BC" stroke-width="2"/>
+  <rect x="502" y="272" width="76" height="76" fill="#FFFFFF"/>
+  <!-- 지하철 노선 -->
+  <line x1="540" y1="0" x2="540" y2="600" stroke="#1CA4D8" stroke-width="6" stroke-dasharray="14 8" opacity=".8"/>
+  <line x1="0" y1="310" x2="1200" y2="310" stroke="#747F00" stroke-width="6" stroke-dasharray="14 8" opacity=".8"/>
+  <text x="540" y="140" text-anchor="middle" font-size="30" font-weight="700" fill="#2D1F1A" transform="rotate(90 540 140)" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">동작대로</text>
+  <text x="540" y="470" text-anchor="middle" font-size="30" font-weight="700" fill="#2D1F1A" transform="rotate(90 540 470)" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">동작대로</text>
+  <!-- 걸음 경로 -->
+  <g fill="none" stroke="#C9A96E" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 12">
+    <polyline points="640,245 640,170 800,170"/>
+    <polyline points="286,420 720,420 720,140 800,140"/>
+    <polyline points="900,372 900,214"/>
+  </g>
+  <!-- 서송타워 -->
+  <rect x="800" y="100" width="150" height="110" rx="8" fill="#D4C8BC" stroke="#78605B" stroke-width="4"/>
+  <g fill="#F5F0EB"><rect x="820" y="125" width="26" height="26"/><rect x="862" y="125" width="26" height="26"/><rect x="904" y="125" width="26" height="26"/><rect x="820" y="165" width="26" height="26"/><rect x="904" y="165" width="26" height="26"/></g>
+  <path d="M875 20c-19 0-34 15-34 33 0 25 34 57 34 57s34-32 34-57c0-18-15-33-34-33z" fill="#78605B" stroke="#FFFFFF" stroke-width="4"/>
+  <circle cx="875" cy="52" r="11" fill="#C9A96E"/>
+  <rect x="935" y="14" width="250" height="90" rx="12" fill="#FFFFFF" stroke="#78605B" stroke-width="3"/>
+  <text x="1060" y="50" text-anchor="middle" font-size="30" font-weight="700" fill="#2D1F1A">HS신경외과의원</text>
+  <text x="1060" y="84" text-anchor="middle" font-size="26" fill="#5F4A45">서송타워 7층</text>
+  <!-- 역 -->
+  <circle cx="540" cy="310" r="24" fill="#FFFFFF" stroke="#2D1F1A" stroke-width="6"/>
+  <rect x="150" y="190" width="330" height="70" rx="12" fill="#FFFFFF" stroke="#2D1F1A" stroke-width="3"/>
+  <text x="315" y="224" text-anchor="middle" font-size="30" font-weight="700" fill="#2D1F1A">총신대입구(이수)역</text>
+  <text x="315" y="251" text-anchor="middle" font-size="22" fill="#5F4A45">4호선 · 7호선</text>
+  <!-- 출구 -->
+  <circle cx="640" cy="260" r="28" fill="#78605B" stroke="#FFFFFF" stroke-width="4"/>
+  <text x="640" y="271" text-anchor="middle" font-size="30" font-weight="700" fill="#FFFFFF">14</text>
+  <text x="674" y="259" font-size="26" font-weight="700" fill="#2D1F1A" stroke="#F5F0EB" stroke-width="6" paint-order="stroke" dx="0">4호선 14번 출구</text>
+  <circle cx="258" cy="420" r="28" fill="#78605B" stroke="#FFFFFF" stroke-width="4"/>
+  <text x="258" y="431" text-anchor="middle" font-size="30" font-weight="700" fill="#FFFFFF">12</text>
+  <text x="258" y="480" text-anchor="middle" font-size="26" font-weight="700" fill="#2D1F1A">7호선 12번 출구</text>
+  <!-- 도보 시간 -->
+  <g font-size="28" font-weight="700" fill="#5F4A45">
+    <rect x="650" y="112" width="130" height="44" rx="22" fill="#FFFFFF" stroke="#C9A96E" stroke-width="3"/>
+    <text x="715" y="144" text-anchor="middle" dx="0">도보 1분</text>
+    <rect x="360" y="398" width="130" height="44" rx="22" fill="#FFFFFF" stroke="#C9A96E" stroke-width="3"/>
+    <text x="425" y="430" text-anchor="middle">도보 5분</text>
+    <rect x="835" y="296" width="130" height="44" rx="22" fill="#FFFFFF" stroke="#C9A96E" stroke-width="3"/>
+    <text x="900" y="328" text-anchor="middle">도보 2분</text>
+  </g>
+  <!-- 버스정류장 -->
+  <rect x="870" y="372" width="60" height="42" rx="9" fill="#5F4A45"/>
+  <rect x="880" y="380" width="40" height="13" rx="3" fill="#F5F0EB"/>
+  <circle cx="887" cy="416" r="6" fill="#5F4A45"/><circle cx="913" cy="416" r="6" fill="#5F4A45"/>
+  <text x="900" y="462" text-anchor="middle" font-size="26" font-weight="700" fill="#2D1F1A" stroke="#F5F0EB" stroke-width="6" paint-order="stroke">남성사계시장앞</text>
+  <text x="900" y="492" text-anchor="middle" font-size="24" fill="#5F4A45" stroke="#F5F0EB" stroke-width="6" paint-order="stroke">버스정류장</text>
+  <!-- 방위 -->
+  <g transform="translate(1135 560)">
+    <circle r="30" fill="#FFFFFF" stroke="#D4C8BC" stroke-width="2"/>
+    <path d="M0-24L10 8 0 2-10 8Z" fill="#78605B"/>
+    <text y="-38" text-anchor="middle" font-size="22" font-weight="700" fill="#2D1F1A">N</text>
+  </g>
+  <!-- 범례 -->
+  <g font-size="22" fill="#5F4A45">
+    <text x="40" y="578">약도이며 실제 거리·축척과 다를 수 있습니다.</text>
+    <line x1="720" y1="570" x2="764" y2="570" stroke="#1CA4D8" stroke-width="6" stroke-dasharray="12 6"/>
+    <text x="772" y="578">4호선</text>
+    <line x1="850" y1="570" x2="894" y2="570" stroke="#747F00" stroke-width="6" stroke-dasharray="12 6"/>
+    <text x="902" y="578">7호선</text>
+  </g>
+</svg>

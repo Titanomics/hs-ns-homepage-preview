@@ -1,0 +1,263 @@
+{
+  "doctorProfile": {
+    "src": "/hs-ns-homepage-preview/images/generated/doctorProfile-1920.webp",
+    "widths": [
+      480,
+      768,
+      1280,
+      1920
+    ],
+    "width": 1920,
+    "height": 2880,
+    "focal": "top"
+  },
+  "entrance": {
+    "src": "/hs-ns-homepage-preview/images/generated/entrance-1920.webp",
+    "widths": [
+      480,
+      768,
+      1280,
+      1920
+    ],
+    "width": 1920,
+    "height": 1280
+  },
+  "eq_accuray": {
+    "src": "/hs-ns-homepage-preview/images/generated/eq_accuray-420.webp",
+    "widths": [
+      420
+    ],
+    "width": 420,
+    "height": 300
+  },
+  "eq_amistar": {
+    "src": "/hs-ns-homepage-preview/images/generated/eq_amistar-1024.webp",
+    "widths": [
+      480,
+      768,
+      1024
+    ],
+    "width": 1024,
+    "height": 1024
+  },
+  "eq_cryion": {
+    "src": "/hs-ns-homepage-preview/images/generated/eq_cryion-374.webp",
+    "widths": [
+      374
+    ],
+    "width": 374,
+    "height": 414
+  },
+  "eq_cryomaster": {
+    "src": "/hs-ns-homepage-preview/images/generated/eq_cryomaster-1280.webp",
+    "widths": [
+      480,
+      768,
+      1280
+    ],
+    "width": 1280,
+    "height": 720
+  },
+  "eq_ecube": {
+    "src": "/hs-ns-homepage-preview/images/generated/eq_ecube-800.webp",
+    "widths": [
+      480,
+      768,
+      800
+    ],
+    "width": 800,
+    "height": 1080
+  },
+  "eq_shockwave": {
+    "src": "/hs-ns-homepage-preview/images/generated/eq_shockwave-380.webp",
+    "widths": [
+      380
+    ],
+    "width": 380,
+    "height": 688
+  },
+  "eq_thors": {
+    "src": "/hs-ns-homepage-preview/images/generated/eq_thors-962.webp",
+    "widths": [
+      480,
+      768,
+      962
+    ],
+    "width": 962,
+    "height": 1635
+  },
+  "exterior": {
+    "src": "/hs-ns-homepage-preview/images/generated/exterior-1920.webp",
+    "widths": [
+      480,
+      768,
+      1280,
+      1920
+    ],
+    "width": 1920,
+    "height": 1920
+  },
+  "facility1": {
+    "src": "/hs-ns-homepage-preview/images/generated/facility1-1920.webp",
+    "widths": [
+      480,
+      768,
+      1280,
+      1920
+    ],
+    "width": 1920,
+    "height": 1280
+  },
+  "facility2": {
+    "src": "/hs-ns-homepage-preview/images/generated/facility2-1920.webp",
+    "widths": [
+      480,
+      768,
+      1280,
+      1920
+    ],
+    "width": 1920,
+    "height": 1280
+  },
+  "facility3": {
+    "src": "/hs-ns-homepage-preview/images/generated/facility3-1920.webp",
+    "widths": [
+      480,
+      768,
+      1280,
+      1920
+    ],
+    "width": 1920,
+    "height": 1280
+  },
+  "facility4": {
+    "src": "/hs-ns-homepage-preview/images/generated/facility4-1920.webp",
+    "widths": [
+      480,
+      768,
+      1280,
+      1920
+    ],
+    "width": 1920,
+    "height": 1280
+  },
+  "facility5": {
+    "src": "/hs-ns-homepage-preview/images/generated/facility5-1920.webp",
+    "widths": [
+      480,
+      768,
+      1280,
+      1920
+    ],
+    "width": 1920,
+    "height": 1280
+  },
+  "facility6": {
+    "src": "/hs-ns-homepage-preview/images/generated/facility6-1920.webp",
+    "widths": [
+      480,
+      768,
+      1280,
+      1920
+    ],
+    "width": 1920,
+    "height": 1280
+  },
+  "hero1": {
+    "src": "/hs-ns-homepage-preview/images/generated/hero1-1920.webp",
+    "widths": [
+      480,
+      768,
+      1280,
+      1920
+    ],
+    "width": 1920,
+    "height": 1280,
+    "focal": "center",
+    "mobile": [
+      {
+        "width": 720,
+        "src": "/hs-ns-homepage-preview/images/generated/hero1-mobile-720x1280.webp"
+      },
+      {
+        "width": 828,
+        "src": "/hs-ns-homepage-preview/images/generated/hero1-mobile-828x1472.webp"
+      },
+      {
+        "width": 1080,
+        "src": "/hs-ns-homepage-preview/images/generated/hero1-mobile-1080x1920.webp"
+      }
+    ],
+    "mobileSrc": "/hs-ns-homepage-preview/images/generated/hero1-mobile-1080x1920.webp"
+  },
+  "hero2": {
+    "src": "/hs-ns-homepage-preview/images/generated/hero2-1920.webp",
+    "widths": [
+      480,
+      768,
+      1280,
+      1920
+    ],
+    "width": 1920,
+    "height": 1280,
+    "focal": "center",
+    "mobile": [
+      {
+        "width": 720,
+        "src": "/hs-ns-homepage-preview/images/generated/hero2-mobile-720x1280.webp"
+      },
+      {
+        "width": 828,
+        "src": "/hs-ns-homepage-preview/images/generated/hero2-mobile-828x1472.webp"
+      },
+      {
+        "width": 1080,
+        "src": "/hs-ns-homepage-preview/images/generated/hero2-mobile-1080x1920.webp"
+      }
+    ],
+    "mobileSrc": "/hs-ns-homepage-preview/images/generated/hero2-mobile-1080x1920.webp"
+  },
+  "hero3": {
+    "src": "/hs-ns-homepage-preview/images/generated/hero3-1920.webp",
+    "widths": [
+      480,
+      768,
+      1280,
+      1920
+    ],
+    "width": 1920,
+    "height": 1280,
+    "focal": "center",
+    "mobile": [
+      {
+        "width": 720,
+        "src": "/hs-ns-homepage-preview/images/generated/hero3-mobile-720x1280.webp"
+      },
+      {
+        "width": 828,
+        "src": "/hs-ns-homepage-preview/images/generated/hero3-mobile-828x1472.webp"
+      },
+      {
+        "width": 1080,
+        "src": "/hs-ns-homepage-preview/images/generated/hero3-mobile-1080x1920.webp"
+      }
+    ],
+    "mobileSrc": "/hs-ns-homepage-preview/images/generated/hero3-mobile-1080x1920.webp"
+  },
+  "logo": {
+    "src": "/hs-ns-homepage-preview/images/generated/logo-333.webp",
+    "widths": [
+      333
+    ],
+    "width": 333,
+    "height": 103
+  },
+  "logoWhite": {
+    "src": "/hs-ns-homepage-preview/images/generated/logoWhite-333.webp",
+    "widths": [
+      333
+    ],
+    "width": 333,
+    "height": 103
+  }
+}
